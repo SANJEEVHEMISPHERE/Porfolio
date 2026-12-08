@@ -2088,11 +2088,14 @@ p {
     position: fixed;
     top: 0;
     left: 0;
-    width: 6px;
-    height: 10px;
-    border-radius: 1px;
-    background-color: var(--accent);
+    width: 14px;
+    height: 14px;
+    color: var(--accent);
     will-change: transform;
+  }
+
+  .dev-cursor-caret svg {
+    display: block;
   }
 
   .dev-cursor-reticle {

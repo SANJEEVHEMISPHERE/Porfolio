@@ -739,19 +739,21 @@
     }
 
     function renderFrame() {
-      reticleX += (targetX - reticleX) * 0.22;
-      reticleY += (targetY - reticleY) * 0.22;
+      var reticleTargetX = targetX + 5;
+      var reticleTargetY = targetY + 5;
+      reticleX += (reticleTargetX - reticleX) * 0.22;
+      reticleY += (reticleTargetY - reticleY) * 0.22;
 
       reticle.style.transform =
         'translate3d(' + reticleX + 'px, ' + reticleY + 'px, 0) translate(-50%, -50%)';
       tagEl.style.transform =
         'translate3d(' + (reticleX + 20) + 'px, ' + (reticleY + 20) + 'px, 0)';
 
-      if (Math.abs(targetX - reticleX) > 0.2 || Math.abs(targetY - reticleY) > 0.2) {
+      if (Math.abs(reticleTargetX - reticleX) > 0.2 || Math.abs(reticleTargetY - reticleY) > 0.2) {
         rafId = window.requestAnimationFrame(renderFrame);
       } else {
-        reticleX = targetX;
-        reticleY = targetY;
+        reticleX = reticleTargetX;
+        reticleY = reticleTargetY;
         reticle.style.transform =
           'translate3d(' + reticleX + 'px, ' + reticleY + 'px, 0) translate(-50%, -50%)';
         tagEl.style.transform =
@@ -776,12 +778,12 @@
         targetX = event.clientX;
         targetY = event.clientY;
         caret.style.transform =
-          'translate3d(' + targetX + 'px, ' + targetY + 'px, 0) translate(-50%, -50%)';
+          'translate3d(' + targetX + 'px, ' + targetY + 'px, 0) translate(-2px, -1.5px)';
 
         if (!hasMoved) {
           hasMoved = true;
-          reticleX = targetX;
-          reticleY = targetY;
+          reticleX = targetX + 5;
+          reticleY = targetY + 5;
           document.documentElement.classList.add('has-custom-cursor');
         }
 
