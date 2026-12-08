@@ -661,6 +661,160 @@
     });
   }
 
+  /**
+   * Initialize the developer-style bracket reticle and terminal caret cursor.
+   */
+  function initDeveloperCursor() {
+    var cursorRoot = document.getElementById('dev-cursor');
+    var reticle = document.getElementById('dev-cursor-reticle');
+    var caret = document.getElementById('dev-cursor-caret');
+    var tagEl = document.getElementById('dev-cursor-tag');
+
+    if (!cursorRoot || !reticle || !caret || !tagEl || typeof window.matchMedia !== 'function') {
+      return;
+    }
+
+    var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!finePointer || reducedMotion) {
+      return;
+    }
+
+    var targetX = 0;
+    var targetY = 0;
+    var reticleX = 0;
+    var reticleY = 0;
+    var hasMoved = false;
+    var rafId = null;
+
+    function getContextForTarget(target) {
+      if (!target || !target.closest) {
+        return { interactive: false, tag: '' };
+      }
+
+      if (target.closest('#copy-email-btn')) {
+        return { interactive: true, tag: 'copy()' };
+      }
+      if (target.closest('a[download]')) {
+        return { interactive: true, tag: 'get.pdf' };
+      }
+      if (target.closest('a[href^="mailto:"]')) {
+        return { interactive: true, tag: 'mail()' };
+      }
+      if (target.closest('a[href^="tel:"]')) {
+        return { interactive: true, tag: 'call()' };
+      }
+      if (target.closest('.cert-thumb')) {
+        return { interactive: true, tag: 'view()' };
+      }
+      if (target.closest('.path-node')) {
+        return { interactive: true, tag: 'trace()' };
+      }
+      if (target.closest('.project-frame, .project-slideshow-dot')) {
+        return { interactive: true, tag: 'inspect()' };
+      }
+      if (target.closest('a[target="_blank"]')) {
+        return { interactive: true, tag: 'open()' };
+      }
+      if (target.closest('a, button')) {
+        return { interactive: true, tag: 'nav()' };
+      }
+      if (target.closest('.api-card')) {
+        return { interactive: false, tag: '{json}' };
+      }
+      return { interactive: false, tag: '' };
+    }
+
+    function updateTagAndState(target) {
+      var ctx = getContextForTarget(target);
+      cursorRoot.classList.toggle('is-hover', ctx.interactive);
+      if (ctx.tag) {
+        if (tagEl.textContent !== ctx.tag) {
+          tagEl.textContent = ctx.tag;
+        }
+        cursorRoot.classList.add('has-tag');
+      } else {
+        cursorRoot.classList.remove('has-tag');
+      }
+    }
+
+    function renderFrame() {
+      reticleX += (targetX - reticleX) * 0.22;
+      reticleY += (targetY - reticleY) * 0.22;
+
+      reticle.style.transform =
+        'translate3d(' + reticleX + 'px, ' + reticleY + 'px, 0) translate(-50%, -50%)';
+      tagEl.style.transform =
+        'translate3d(' + (reticleX + 20) + 'px, ' + (reticleY + 20) + 'px, 0)';
+
+      if (Math.abs(targetX - reticleX) > 0.2 || Math.abs(targetY - reticleY) > 0.2) {
+        rafId = window.requestAnimationFrame(renderFrame);
+      } else {
+        reticleX = targetX;
+        reticleY = targetY;
+        reticle.style.transform =
+          'translate3d(' + reticleX + 'px, ' + reticleY + 'px, 0) translate(-50%, -50%)';
+        tagEl.style.transform =
+          'translate3d(' + (reticleX + 20) + 'px, ' + (reticleY + 20) + 'px, 0)';
+        rafId = null;
+      }
+    }
+
+    function scheduleRender() {
+      if (rafId === null) {
+        rafId = window.requestAnimationFrame(renderFrame);
+      }
+    }
+
+    document.addEventListener(
+      'pointermove',
+      function (event) {
+        if (event.pointerType === 'touch') {
+          return;
+        }
+
+        targetX = event.clientX;
+        targetY = event.clientY;
+        caret.style.transform =
+          'translate3d(' + targetX + 'px, ' + targetY + 'px, 0) translate(-50%, -50%)';
+
+        if (!hasMoved) {
+          hasMoved = true;
+          reticleX = targetX;
+          reticleY = targetY;
+          document.documentElement.classList.add('has-custom-cursor');
+        }
+
+        cursorRoot.classList.add('is-visible');
+        updateTagAndState(event.target);
+        scheduleRender();
+      },
+      { passive: true }
+    );
+
+    document.addEventListener(
+      'pointerdown',
+      function (event) {
+        if (event.pointerType !== 'touch') {
+          cursorRoot.classList.add('is-down');
+        }
+      },
+      { passive: true }
+    );
+
+    document.addEventListener(
+      'pointerup',
+      function () {
+        cursorRoot.classList.remove('is-down');
+      },
+      { passive: true }
+    );
+
+    document.documentElement.addEventListener('mouseleave', function () {
+      cursorRoot.classList.remove('is-visible', 'is-down');
+    });
+  }
+
   function init() {
     initHeroSequence();
     initScrollEffects();
@@ -671,6 +825,7 @@
     initProjectScreenshots();
     initProjectSlideshows();
     initCopyEmail();
+    initDeveloperCursor();
   }
 
   if (document.readyState === 'loading') {
