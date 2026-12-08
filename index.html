@@ -1,0 +1,1027 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanjeev Pandey | Backend &amp; Full Stack Developer</title>
+  <meta name="description" content="Backend and full-stack developer from Roorkee, India. Built the backend of a live consultation app with Node.js, MongoDB, MySQL, JWT, Agora and Twilio.">
+  <meta name="author" content="Sanjeev Pandey">
+  <meta name="robots" content="index, follow">
+  <!-- TODO: add canonical and og:url once SITE_URL is known -->
+  <meta property="og:title" content="Sanjeev Pandey | Backend &amp; Full Stack Developer">
+  <meta property="og:description" content="Backend and full-stack developer from Roorkee, India. Built the backend of a live consultation app with Node.js, MongoDB, MySQL, JWT, Agora and Twilio.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/sanjeev.webp">
+  <meta property="og:image:alt" content="Portrait of Sanjeev Pandey">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Sanjeev Pandey | Backend &amp; Full Stack Developer">
+  <meta name="twitter:description" content="Backend and full-stack developer from Roorkee, India. Built the backend of a live consultation app with Node.js, MongoDB, MySQL, JWT, Agora and Twilio.">
+  <meta name="theme-color" content="#0A2A2F">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Sanjeev Pandey",
+      "jobTitle": "Backend and Full Stack Developer",
+      "email": "pandeysanjeev776@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Roorkee",
+        "addressRegion": "Uttarakhand",
+        "addressCountry": "India"
+      },
+      "sameAs": [
+        "https://github.com/SANJEEVHEMISPHERE"
+      ],
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Quantum University"
+      }
+    }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A2A2F'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='600' font-size='28' fill='%23E9A23B'%3ESP%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=JetBrains+Mono:wght@400&family=Manrope:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css?v=3">
+  <script src="js/script.js?v=3" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="scroll-progress" aria-hidden="true">
+    <span class="scroll-progress-bar" id="scroll-progress-bar"></span>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="brand-wordmark" href="#home">Sanjeev Pandey</a>
+
+        <div class="nav-desktop">
+          <ul class="nav-links">
+            <li><a class="site-nav-link" href="#about">About</a></li>
+            <li><a class="site-nav-link" href="#skills">Skills</a></li>
+            <li><a class="site-nav-link" href="#experience">Experience</a></li>
+            <li><a class="site-nav-link" href="#projects">Projects</a></li>
+            <li><a class="site-nav-link" href="#education">Education</a></li>
+            <li><a class="site-nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="menu-toggle-label">Menu</span>
+          <span class="menu-hamburger" aria-hidden="true">
+            <span class="menu-hamburger-line"></span>
+            <span class="menu-hamburger-line"></span>
+          </span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation" hidden>
+    <div class="container mobile-menu-inner">
+      <div class="mobile-menu-top">
+        <a class="brand-wordmark" href="#home">Sanjeev Pandey</a>
+        <button type="button" class="menu-close" id="menu-close" aria-label="Close navigation menu">
+          <span class="menu-close-label">Close</span>
+          <span class="menu-close-icon" aria-hidden="true">
+            <span class="menu-close-line"></span>
+            <span class="menu-close-line"></span>
+          </span>
+        </button>
+      </div>
+
+      <ul class="mobile-menu-links">
+        <li><a class="mobile-nav-link" href="#about">About</a></li>
+        <li><a class="mobile-nav-link" href="#skills">Skills</a></li>
+        <li><a class="mobile-nav-link" href="#experience">Experience</a></li>
+        <li><a class="mobile-nav-link" href="#projects">Projects</a></li>
+        <li><a class="mobile-nav-link" href="#education">Education</a></li>
+        <li><a class="mobile-nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <main id="main-content" tabindex="-1">
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-12 col-lg-7 order-2 order-lg-1">
+            <div class="hero-content">
+              <p class="hero-eyebrow hero-fade-group">Roorkee, Uttarakhand, India</p>
+
+              <h1 class="hero-title">
+                <span class="hero-name-line"><span class="hero-name-inner hero-name-first">Sanjeev</span></span>
+                <span class="hero-name-line"><span class="hero-name-inner hero-name-second">Pandey</span></span>
+              </h1>
+
+              <div class="hero-fade-group">
+                <p class="hero-role">Backend and Full Stack Developer</p>
+                <p class="hero-tagline">I build the APIs, databases and real-time services that sit behind live apps: video calls, chat, payments and the data that connects them.</p>
+
+                <div class="hero-actions">
+                  <a class="btn-solid" href="#projects">View projects</a>
+                  <a class="btn-outline" href="assets/resume.pdf" download>Download resume</a>
+                  <a class="hero-text-link" href="#contact">Contact</a>
+                </div>
+
+                <dl class="hero-facts">
+                  <div class="hero-fact">
+                    <dt class="hero-fact-label">CGPA, out of 10</dt>
+                    <dd class="hero-fact-value">8.2</dd>
+                  </div>
+                  <div class="hero-fact">
+                    <dt class="hero-fact-label">Internships completed</dt>
+                    <dd class="hero-fact-value">3</dd>
+                  </div>
+                  <div class="hero-fact">
+                    <dt class="hero-fact-label">B.Tech CSE graduation</dt>
+                    <dd class="hero-fact-value">2027</dd>
+                  </div>
+                </dl>
+
+                <ul class="hero-socials" aria-label="Social links">
+                  <li>
+                    <a class="social-icon-btn" href="https://github.com/SANJEEVHEMISPHERE" target="_blank" rel="noopener noreferrer" aria-label="Sanjeev Pandey on GitHub">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                        <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <!-- TODO: replace -->
+                    <a class="social-icon-btn" href="LINKEDIN_URL_HERE" target="_blank" rel="noopener noreferrer" aria-label="Sanjeev Pandey on LinkedIn">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect width="4" height="12" x="2" y="9"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="social-icon-btn" href="mailto:pandeysanjeev776@gmail.com" aria-label="Email Sanjeev Pandey">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-5 order-1 order-lg-2">
+            <div class="hero-visual hero-visual-fade">
+              <div class="hero-arch-wrap">
+                <div class="hero-arch">
+                  <img
+                    class="hero-photo"
+                    src="assets/sanjeev.webp"
+                    width="1024"
+                    height="1024"
+                    alt="Portrait of Sanjeev Pandey"
+                    decoding="async"
+                    fetchpriority="high"
+                  >
+                </div>
+              </div>
+
+              <div class="api-card">
+                <div class="api-card-top" aria-hidden="true">
+                  <span class="api-dot"></span>
+                  <span class="api-dot"></span>
+                  <span class="api-dot"></span>
+                  <span class="api-endpoint">GET /developer/sanjeev</span>
+                </div>
+                <pre class="api-code"><code aria-label="Profile summary shown as an API response"><span class="api-punct">{</span>
+  <span class="api-key">"name"</span><span class="api-punct">:</span> <span class="api-str">"Sanjeev Pandey"</span><span class="api-punct">,</span>
+  <span class="api-key">"role"</span><span class="api-punct">:</span> <span class="api-str">"Backend Developer"</span><span class="api-punct">,</span>
+  <span class="api-key">"stack"</span><span class="api-punct">: [</span><span class="api-str">"Node.js"</span><span class="api-punct">,</span> <span class="api-str">"MongoDB"</span><span class="api-punct">,</span> <span class="api-str">"MySQL"</span><span class="api-punct">],</span>
+  <span class="api-key">"cgpa"</span><span class="api-punct">:</span> <span class="api-num">8.2</span><span class="api-punct">,</span>
+  <span class="api-key">"status"</span><span class="api-punct">:</span> <span class="api-num">200</span>
+<span class="api-punct">}</span></code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section-block about-section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-12 col-lg-5">
+            <h2 id="about-heading" class="section-heading">Backend first, full stack when the project needs it.</h2>
+          </div>
+
+          <div class="col-12 col-lg-7">
+            <p class="about-lead">I am a B.Tech Computer Science Engineering student at Quantum University, Roorkee, graduating in 2027 with a CGPA of 8.2. I started by building front-end pages for client websites, then moved to the server side, where I now do most of my work.</p>
+            <p class="about-body">During my backend internship at Digital In App I owned the backend of a live consultation app: the database, the APIs, live audio, video and chat, JWT login and payments. Outside internships I built a full-stack Student Result Management System and deployed it on Vercel and Render.</p>
+
+            <dl class="about-facts">
+              <div class="about-fact-row">
+                <dt class="about-fact-label">Based in</dt>
+                <dd class="about-fact-value">Roorkee, Uttarakhand, India</dd>
+              </div>
+              <div class="about-fact-row">
+                <dt class="about-fact-label">Studying</dt>
+                <dd class="about-fact-value">B.Tech CSE, Quantum University, expected 2027</dd>
+              </div>
+              <div class="about-fact-row">
+                <dt class="about-fact-label">Main stack</dt>
+                <dd class="about-fact-value">Node.js, Express.js, MongoDB, MySQL</dd>
+              </div>
+              <div class="about-fact-row">
+                <dt class="about-fact-label">Also</dt>
+                <dd class="about-fact-value">Lead member of the Genesis Club</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section-block skills-section" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 id="skills-heading" class="section-heading">The stack I work in.</h2>
+        <p class="skills-intro">Hover or focus a layer to see which tools I use there.</p>
+
+        <ol class="request-path" id="request-path" aria-label="How a request moves through an app">
+          <li class="path-node" tabindex="0" data-layer="client">
+            <span class="path-step" aria-hidden="true">1</span>
+            <h3 class="path-title">Client</h3>
+            <p class="path-caption">What the user sees.</p>
+          </li>
+          <li class="path-node" tabindex="0" data-layer="api">
+            <span class="path-step" aria-hidden="true">2</span>
+            <h3 class="path-title">API</h3>
+            <p class="path-caption">Routes, auth and logic.</p>
+          </li>
+          <li class="path-node" tabindex="0" data-layer="data">
+            <span class="path-step" aria-hidden="true">3</span>
+            <h3 class="path-title">Data</h3>
+            <p class="path-caption">Where records live.</p>
+          </li>
+          <li class="path-node" tabindex="0" data-layer="live">
+            <span class="path-step" aria-hidden="true">4</span>
+            <h3 class="path-title">Live services</h3>
+            <p class="path-caption">Calls, chat and messages.</p>
+          </li>
+          <li class="path-node" tabindex="0" data-layer="ship">
+            <span class="path-step" aria-hidden="true">5</span>
+            <h3 class="path-title">Ship and test</h3>
+            <p class="path-caption">Checked, then deployed.</p>
+          </li>
+        </ol>
+
+        <div class="skills-ledger" id="skills-ledger">
+          <div class="skills-row row g-3 align-items-baseline">
+            <div class="col-12 col-lg-4">
+              <h3 class="skills-category">Languages</h3>
+            </div>
+            <div class="col-12 col-lg-8">
+              <ul class="skills-pills">
+                <li class="skill-pill">Java</li>
+                <li class="skill-pill">JavaScript</li>
+                <li class="skill-pill">C</li>
+                <li class="skill-pill">Python</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="skills-row row g-3 align-items-baseline">
+            <div class="col-12 col-lg-4">
+              <h3 class="skills-category">Frontend</h3>
+            </div>
+            <div class="col-12 col-lg-8">
+              <ul class="skills-pills">
+                <li class="skill-pill" data-layer="client">HTML</li>
+                <li class="skill-pill" data-layer="client">CSS</li>
+                <li class="skill-pill" data-layer="client">Bootstrap</li>
+                <li class="skill-pill" data-layer="client">React</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="skills-row row g-3 align-items-baseline">
+            <div class="col-12 col-lg-4">
+              <h3 class="skills-category">Backend</h3>
+            </div>
+            <div class="col-12 col-lg-8">
+              <ul class="skills-pills">
+                <li class="skill-pill" data-layer="api">Node.js</li>
+                <li class="skill-pill" data-layer="api">Express.js</li>
+                <li class="skill-pill" data-layer="api">REST APIs</li>
+                <li class="skill-pill" data-layer="api">JWT Authentication</li>
+                <li class="skill-pill" data-layer="live">Twilio</li>
+                <li class="skill-pill" data-layer="live">Agora</li>
+                <li class="skill-pill" data-layer="live">Firebase</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="skills-row row g-3 align-items-baseline">
+            <div class="col-12 col-lg-4">
+              <h3 class="skills-category">Databases</h3>
+            </div>
+            <div class="col-12 col-lg-8">
+              <ul class="skills-pills">
+                <li class="skill-pill" data-layer="data">MongoDB</li>
+                <li class="skill-pill" data-layer="data">MySQL</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="skills-row row g-3 align-items-baseline">
+            <div class="col-12 col-lg-4">
+              <h3 class="skills-category">Tools and platforms</h3>
+            </div>
+            <div class="col-12 col-lg-8">
+              <ul class="skills-pills">
+                <li class="skill-pill" data-layer="ship">Git</li>
+                <li class="skill-pill" data-layer="ship">GitHub</li>
+                <li class="skill-pill" data-layer="ship">Postman</li>
+                <li class="skill-pill" data-layer="data">MongoDB Compass</li>
+                <li class="skill-pill" data-layer="ship">Vercel</li>
+                <li class="skill-pill" data-layer="ship">Render</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section-block experience-section" aria-labelledby="experience-heading">
+      <div class="container">
+        <h2 id="experience-heading" class="section-heading">Three internships, one live product.</h2>
+        <p class="experience-intro">Each role links to the certificate I received.</p>
+
+        <ol class="timeline">
+          <li class="timeline-entry">
+            <div class="timeline-rail">
+              <p class="timeline-period">Jul 2026 to Aug 2026</p>
+              <p class="timeline-location">Dehradun, India</p>
+            </div>
+
+            <div class="timeline-content">
+              <h3 class="timeline-role">Backend Developer Intern</h3>
+              <p class="timeline-company">Digital In App</p>
+              <p class="timeline-summary">I owned the backend of an online professional-consultation app.</p>
+
+              <ul class="timeline-bullets">
+                <li>Built the Node.js and Express backend: the database, the APIs and the services the app depends on.</li>
+                <li>Designed MySQL and MongoDB schemas for bookings, transaction history, astrologer availability and user profiles, and used MongoDB Compass to verify data during development.</li>
+                <li>Set up live audio, video and chat consultations with Agora, Twilio and Firebase, so a user can message or call an astrologer inside the app.</li>
+                <li>Added JWT login and payment gateway integration, tested every CRUD route (GET, POST, PUT, DELETE) in Postman, and deducted the consultation fee from the user's balance during the call.</li>
+              </ul>
+
+              <ul class="timeline-tools" aria-label="Tools used at Digital In App">
+                <li class="timeline-tool">Node.js</li>
+                <li class="timeline-tool">Express.js</li>
+                <li class="timeline-tool">MongoDB</li>
+                <li class="timeline-tool">MySQL</li>
+                <li class="timeline-tool">Agora</li>
+                <li class="timeline-tool">Twilio</li>
+                <li class="timeline-tool">Firebase</li>
+                <li class="timeline-tool">JWT</li>
+                <li class="timeline-tool">Postman</li>
+              </ul>
+
+              <div class="timeline-cert">
+                <button
+                  type="button"
+                  class="cert-thumb"
+                  data-cert-src="assets/certs/digital-in-app.jpg"
+                  data-cert-company="Digital In App"
+                  data-cert-role="Backend Developer Intern"
+                  data-cert-alt="Internship certificate from Digital In App"
+                >
+                  <span class="cert-thumb-frame">
+                    <img
+                      class="cert-thumb-img"
+                      src="assets/certs/digital-in-app.jpg"
+                      width="800"
+                      height="565"
+                      loading="lazy"
+                      decoding="async"
+                      alt="Internship certificate from Digital In App"
+                    >
+                  </span>
+                  <span class="cert-thumb-meta">
+                    <span class="cert-thumb-action">View certificate</span>
+                    <span class="cert-thumb-company">Digital In App</span>
+                  </span>
+                </button>
+
+                <button
+                  type="button"
+                  class="cert-thumb"
+                  data-cert-src="assets/certs/digital-in-app-offer.jpg"
+                  data-cert-company="Digital In App"
+                  data-cert-role="Backend Developer Intern, Offer Letter"
+                  data-cert-alt="Internship offer letter from Digital In App"
+                >
+                  <span class="cert-thumb-frame">
+                    <img
+                      class="cert-thumb-img"
+                      src="assets/certs/digital-in-app-offer.jpg"
+                      width="480"
+                      height="680"
+                      loading="lazy"
+                      decoding="async"
+                      alt="Internship offer letter from Digital In App"
+                    >
+                  </span>
+                  <span class="cert-thumb-meta">
+                    <span class="cert-thumb-action">View offer letter</span>
+                    <span class="cert-thumb-company">Digital In App</span>
+                  </span>
+                </button>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-entry">
+            <div class="timeline-rail">
+              <p class="timeline-period">2025, 1 month</p>
+              <p class="timeline-location">Remote</p>
+            </div>
+
+            <div class="timeline-content">
+              <h3 class="timeline-role">Full Stack Web Development Intern</h3>
+              <p class="timeline-company">Digrows</p>
+
+              <ul class="timeline-bullets">
+                <li>Worked with the dev team on full-stack web app features, from writing code to testing it.</li>
+                <li>Fixed bugs and cleaned up existing code to make pages load faster.</li>
+                <li>Wrote documentation for each feature so the rest of the team could pick it up.</li>
+              </ul>
+
+              <div class="timeline-cert">
+                <button
+                  type="button"
+                  class="cert-thumb"
+                  data-cert-src="assets/certs/digrows.jpg"
+                  data-cert-company="Digrows"
+                  data-cert-role="Full Stack Web Development Intern"
+                >
+                  <span class="cert-thumb-frame">
+                    <img
+                      class="cert-thumb-img"
+                      src="assets/certs/digrows.jpg"
+                      width="1250"
+                      height="1768"
+                      loading="lazy"
+                      decoding="async"
+                      alt="Internship certificate from Digrows"
+                    >
+                  </span>
+                  <span class="cert-thumb-meta">
+                    <span class="cert-thumb-action">View certificate</span>
+                    <span class="cert-thumb-company">Digrows</span>
+                  </span>
+                </button>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-entry">
+            <div class="timeline-rail">
+              <p class="timeline-period">Jul 2024 to Aug 2024</p>
+              <p class="timeline-location">Roorkee, India</p>
+            </div>
+
+            <div class="timeline-content">
+              <h3 class="timeline-role">Full Stack Web Development Intern</h3>
+              <p class="timeline-company">Anonic Technologies Pvt. Ltd.</p>
+
+              <ul class="timeline-bullets">
+                <li>Built responsive pages and interfaces for client websites with HTML, CSS and JavaScript.</li>
+                <li>Handled small Node.js tasks on the server side, which showed me how the front end and back end fit together.</li>
+                <li>Used Git and GitHub to share work with the team.</li>
+              </ul>
+
+              <ul class="timeline-tools" aria-label="Tools used at Anonic Technologies Pvt. Ltd.">
+                <li class="timeline-tool">HTML</li>
+                <li class="timeline-tool">CSS</li>
+                <li class="timeline-tool">JavaScript</li>
+                <li class="timeline-tool">Node.js</li>
+                <li class="timeline-tool">Git</li>
+                <li class="timeline-tool">GitHub</li>
+              </ul>
+
+              <div class="timeline-cert">
+                <button
+                  type="button"
+                  class="cert-thumb"
+                  data-cert-src="assets/certs/anonic.jpg"
+                  data-cert-company="Anonic Technologies Pvt. Ltd."
+                  data-cert-role="Full Stack Web Development Intern"
+                  data-cert-alt="Internship certificate from Anonic Technologies Pvt. Ltd."
+                >
+                  <span class="cert-thumb-frame">
+                    <img
+                      class="cert-thumb-img"
+                      src="assets/certs/anonic.jpg"
+                      width="1500"
+                      height="1061"
+                      loading="lazy"
+                      decoding="async"
+                      alt="Internship certificate from Anonic Technologies Pvt. Ltd."
+                    >
+                  </span>
+                  <span class="cert-thumb-meta">
+                    <span class="cert-thumb-action">View certificate</span>
+                    <span class="cert-thumb-company">Anonic Technologies Pvt. Ltd.</span>
+                  </span>
+                </button>
+
+                <button
+                  type="button"
+                  class="cert-thumb"
+                  data-cert-src="assets/certs/anonic-offer.jpg"
+                  data-cert-company="Anonic Technologies Pvt. Ltd."
+                  data-cert-role="Full Stack Web Development Intern, Offer Letter"
+                  data-cert-alt="Internship offer letter from Anonic Technologies Pvt. Ltd."
+                >
+                  <span class="cert-thumb-frame">
+                    <img
+                      class="cert-thumb-img"
+                      src="assets/certs/anonic-offer.jpg"
+                      width="1250"
+                      height="1768"
+                      loading="lazy"
+                      decoding="async"
+                      alt="Internship offer letter from Anonic Technologies Pvt. Ltd."
+                    >
+                  </span>
+                  <span class="cert-thumb-meta">
+                    <span class="cert-thumb-action">View offer letter</span>
+                    <span class="cert-thumb-company">Anonic Technologies Pvt. Ltd.</span>
+                  </span>
+                </button>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="projects" class="section-block projects-section" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading" class="section-heading">Things I have built and shipped.</h2>
+        <p class="projects-intro">Three projects, each with its code on GitHub.</p>
+
+        <div class="projects-list">
+          <article class="project-row row align-items-center g-4 g-lg-5">
+            <div class="col-12 col-lg-7 order-1 order-lg-2">
+              <div class="project-frame" tabindex="0" data-slideshow>
+                <div class="project-frame-bar">
+                  <span class="project-frame-dots" aria-hidden="true">
+                    <span class="project-frame-dot"></span>
+                    <span class="project-frame-dot"></span>
+                    <span class="project-frame-dot"></span>
+                  </span>
+                  <span class="project-frame-address">frontend-sms-one.vercel.app</span>
+                  <span class="project-frame-spacer" aria-hidden="true"></span>
+                </div>
+                <div class="project-frame-screen">
+                  <div class="project-slideshow-track" data-slideshow-track>
+                    <div class="project-slide" data-slide-label="Login portal">
+                      <img
+                        class="project-screenshot"
+                        src="assets/projects/sms-login.jpg"
+                        width="1024"
+                        height="591"
+                        loading="lazy"
+                        decoding="async"
+                        alt="Screenshot of the Student Result Management System login portal"
+                      >
+                      <p class="project-screenshot-error" hidden>Screenshot could not be loaded.</p>
+                    </div>
+                    <div class="project-slide" data-slide-label="Student dashboard">
+                      <img
+                        class="project-screenshot"
+                        src="assets/projects/sms-student.jpg"
+                        width="1024"
+                        height="484"
+                        loading="lazy"
+                        decoding="async"
+                        alt="Screenshot of the Student Result Management System student dashboard"
+                      >
+                      <p class="project-screenshot-error" hidden>Screenshot could not be loaded.</p>
+                    </div>
+                    <div class="project-slide" data-slide-label="Teacher dashboard">
+                      <img
+                        class="project-screenshot"
+                        src="assets/projects/sms-teacher.jpg"
+                        width="1024"
+                        height="498"
+                        loading="lazy"
+                        decoding="async"
+                        alt="Screenshot of the Student Result Management System teacher dashboard"
+                      >
+                      <p class="project-screenshot-error" hidden>Screenshot could not be loaded.</p>
+                    </div>
+                    <div class="project-slide" data-slide-label="Admin dashboard">
+                      <img
+                        class="project-screenshot"
+                        src="assets/projects/sms-admin.jpg"
+                        width="1024"
+                        height="491"
+                        loading="lazy"
+                        decoding="async"
+                        alt="Screenshot of the Student Result Management System admin dashboard"
+                      >
+                      <p class="project-screenshot-error" hidden>Screenshot could not be loaded.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="project-slideshow-bar">
+                  <span class="project-slideshow-label" data-slideshow-label>Login portal</span>
+                  <div class="project-slideshow-dots" role="group" aria-label="Select Student Result Management System screen">
+                    <button type="button" class="project-slideshow-dot is-active" data-slide-index="0" aria-label="Show Login portal" aria-pressed="true"></button>
+                    <button type="button" class="project-slideshow-dot" data-slide-index="1" aria-label="Show Student dashboard" aria-pressed="false"></button>
+                    <button type="button" class="project-slideshow-dot" data-slide-index="2" aria-label="Show Teacher dashboard" aria-pressed="false"></button>
+                    <button type="button" class="project-slideshow-dot" data-slide-index="3" aria-label="Show Admin dashboard" aria-pressed="false"></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-5 order-2 order-lg-1">
+              <div class="project-content">
+                <h3 class="project-title">Student Result Management System</h3>
+                <p class="project-summary">A full-stack app for storing and viewing student results.</p>
+
+                <ul class="project-bullets">
+                  <li>React and Vite frontend with a Node.js and Express backend on MongoDB.</li>
+                  <li>REST APIs for create, read, update and delete (GET, POST, PUT, DELETE) using JSON, organised into models, routes and controllers.</li>
+                  <li>Every route tested in Postman. Frontend deployed on Vercel and backend on Render.</li>
+                </ul>
+
+                <ul class="project-tech" aria-label="Technologies used in Student Result Management System">
+                  <li class="project-tech-pill">React</li>
+                  <li class="project-tech-pill">Vite</li>
+                  <li class="project-tech-pill">Node.js</li>
+                  <li class="project-tech-pill">Express.js</li>
+                  <li class="project-tech-pill">MongoDB</li>
+                </ul>
+
+                <div class="project-actions">
+                  <a
+                    class="btn-solid"
+                    href="https://frontend-sms-one.vercel.app/login"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Open Student Result Management System live site"
+                  >Live site</a>
+                  <a
+                    class="btn-outline"
+                    href="https://github.com/SANJEEVHEMISPHERE/Student-Managment-System"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View Student Result Management System code on GitHub"
+                  >View code</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-row row align-items-center g-4 g-lg-5">
+            <div class="col-12 col-lg-7 order-1 order-lg-1">
+              <div class="project-frame" tabindex="0">
+                <div class="project-frame-bar">
+                  <span class="project-frame-dots" aria-hidden="true">
+                    <span class="project-frame-dot"></span>
+                    <span class="project-frame-dot"></span>
+                    <span class="project-frame-dot"></span>
+                  </span>
+                  <span class="project-frame-address">Python project</span>
+                  <span class="project-frame-spacer" aria-hidden="true"></span>
+                </div>
+                <div class="project-frame-screen">
+                  <img
+                    class="project-screenshot"
+                    src="assets/projects/ai-stock-predictor.png"
+                    width="1600"
+                    height="1000"
+                    loading="lazy"
+                    decoding="async"
+                    alt="Screenshot of the AI-Based Stock Predictor"
+                  >
+                  <p class="project-screenshot-error" hidden>Screenshot could not be loaded.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-5 order-2 order-lg-2">
+              <div class="project-content">
+                <h3 class="project-title">AI-Based Stock Predictor</h3>
+                <p class="project-summary">A Python program that predicts stock prices from past price data.</p>
+
+                <ul class="project-bullets">
+                  <li>Pulls historical prices from a REST API.</li>
+                  <li>Code split into classes for fetching data, running the model and plotting, using object-oriented design.</li>
+                  <li>Price trends drawn with Matplotlib.</li>
+                </ul>
+
+                <ul class="project-tech" aria-label="Technologies used in AI-Based Stock Predictor">
+                  <li class="project-tech-pill">Python</li>
+                  <li class="project-tech-pill">REST APIs</li>
+                  <li class="project-tech-pill">OOP</li>
+                  <li class="project-tech-pill">Matplotlib</li>
+                </ul>
+
+                <div class="project-actions">
+                  <a
+                    class="btn-outline"
+                    href="https://github.com/SANJEEVHEMISPHERE/gemini-portfolio-advisor"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View AI-Based Stock Predictor code on GitHub"
+                  >View code</a><!-- TODO: confirm this repo is the AI-Based Stock Predictor -->
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-row row align-items-center g-4 g-lg-5">
+            <div class="col-12 col-lg-7 order-1 order-lg-2">
+              <div class="project-frame" tabindex="0" data-slideshow>
+                <div class="project-frame-bar">
+                  <span class="project-frame-dots" aria-hidden="true">
+                    <span class="project-frame-dot"></span>
+                    <span class="project-frame-dot"></span>
+                    <span class="project-frame-dot"></span>
+                  </span>
+                  <span class="project-frame-address">Multi-page website</span>
+                  <span class="project-frame-spacer" aria-hidden="true"></span>
+                </div>
+                <div class="project-frame-screen">
+                  <div class="project-slideshow-track" data-slideshow-track>
+                    <div class="project-slide" data-slide-label="Home page">
+                      <img
+                        class="project-screenshot"
+                        src="assets/projects/sazon-home.jpg"
+                        width="1024"
+                        height="493"
+                        loading="lazy"
+                        decoding="async"
+                        alt="Screenshot of the SAZON e-commerce home page"
+                      >
+                      <p class="project-screenshot-error" hidden>Screenshot could not be loaded.</p>
+                    </div>
+                    <div class="project-slide" data-slide-label="Category page">
+                      <img
+                        class="project-screenshot"
+                        src="assets/projects/sazon-category.jpg"
+                        width="1024"
+                        height="489"
+                        loading="lazy"
+                        decoding="async"
+                        alt="Screenshot of the SAZON e-commerce category page"
+                      >
+                      <p class="project-screenshot-error" hidden>Screenshot could not be loaded.</p>
+                    </div>
+                    <div class="project-slide" data-slide-label="Login page">
+                      <img
+                        class="project-screenshot"
+                        src="assets/projects/sazon-login.png"
+                        width="1024"
+                        height="495"
+                        loading="lazy"
+                        decoding="async"
+                        alt="Screenshot of the SAZON e-commerce login page"
+                      >
+                      <p class="project-screenshot-error" hidden>Screenshot could not be loaded.</p>
+                    </div>
+                    <div class="project-slide" data-slide-label="Product page">
+                      <img
+                        class="project-screenshot"
+                        src="assets/projects/sazon-product.jpg"
+                        width="1024"
+                        height="499"
+                        loading="lazy"
+                        decoding="async"
+                        alt="Screenshot of the SAZON e-commerce product page"
+                      >
+                      <p class="project-screenshot-error" hidden>Screenshot could not be loaded.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="project-slideshow-bar">
+                  <span class="project-slideshow-label" data-slideshow-label>Home page</span>
+                  <div class="project-slideshow-dots" role="group" aria-label="Select SAZON e-commerce screen">
+                    <button type="button" class="project-slideshow-dot is-active" data-slide-index="0" aria-label="Show Home page" aria-pressed="true"></button>
+                    <button type="button" class="project-slideshow-dot" data-slide-index="1" aria-label="Show Category page" aria-pressed="false"></button>
+                    <button type="button" class="project-slideshow-dot" data-slide-index="2" aria-label="Show Login page" aria-pressed="false"></button>
+                    <button type="button" class="project-slideshow-dot" data-slide-index="3" aria-label="Show Product page" aria-pressed="false"></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-5 order-2 order-lg-1">
+              <div class="project-content">
+                <h3 class="project-title">SAZON, a multi-page e-commerce website</h3>
+                <p class="project-summary">An online store with more than 50 linked pages that works on phones and desktops.</p>
+
+                <ul class="project-bullets">
+                  <li>Built with HTML, CSS, Bootstrap and JavaScript.</li>
+                  <li>Product listing, cart and checkout pages with navigation between them.</li>
+                </ul>
+
+                <ul class="project-tech" aria-label="Technologies used in SAZON e-commerce website">
+                  <li class="project-tech-pill">HTML</li>
+                  <li class="project-tech-pill">CSS</li>
+                  <li class="project-tech-pill">Bootstrap</li>
+                  <li class="project-tech-pill">JavaScript</li>
+                </ul>
+
+                <div class="project-actions">
+                  <a
+                    class="btn-outline"
+                    href="https://github.com/SANJEEVHEMISPHERE/Project-Sazon"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View SAZON e-commerce website code on GitHub"
+                  >View code</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="projects-closing">
+          More work is on my GitHub profile.
+          <a
+            class="hero-text-link"
+            href="https://github.com/SANJEEVHEMISPHERE"
+            target="_blank"
+            rel="noopener noreferrer"
+          >github.com/SANJEEVHEMISPHERE</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="education" class="section-block education-section" aria-labelledby="education-heading">
+      <div class="container">
+        <h2 id="education-heading" class="section-heading">Where I studied and what I did beside it.</h2>
+
+        <div class="edu-ledger">
+          <div class="edu-row row g-3 align-items-baseline">
+            <div class="col-12 col-lg-3">
+              <p class="edu-period">Expected 2027</p>
+            </div>
+            <div class="col-12 col-lg-9">
+              <h3 class="edu-degree">B.Tech, Computer Science Engineering</h3>
+              <p class="edu-school">Quantum University, Roorkee</p>
+              <p class="edu-grade">CGPA 8.2 out of 10</p>
+            </div>
+          </div>
+
+          <div class="edu-row row g-3 align-items-baseline">
+            <div class="col-12 col-lg-3">
+              <p class="edu-period">School</p>
+            </div>
+            <div class="col-12 col-lg-9">
+              <h3 class="edu-degree">Class XII: 75.4%, Class X: 90.0%</h3>
+              <p class="edu-school">Army Public School, SP Marg, Lucknow (CBSE)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-subblock">
+          <h3 class="edu-subheading">Certifications</h3>
+          <ul class="cert-list">
+            <li class="cert-row">
+              <span class="cert-name">Cryptography</span>
+              <span class="cert-issuer">Saylor Academy</span>
+            </li>
+            <li class="cert-row">
+              <span class="cert-name">Building with Artificial Intelligence</span>
+              <span class="cert-issuer">Saylor Academy</span>
+            </li>
+            <li class="cert-row">
+              <span class="cert-name">Java Programming Fundamentals</span>
+              <span class="cert-issuer">Great Learning</span>
+            </li>
+            <li class="cert-row">
+              <span class="cert-name">Full Stack Web Development</span>
+              <span class="cert-issuer">Great Learning</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="edu-subblock">
+          <h3 class="edu-subheading">Leadership and activities</h3>
+          <ul class="leadership-list">
+            <li>Lead member of the Genesis Club. I help run entrepreneurship activities and guide juniors on their technical projects.</li>
+            <li>Helped organise college events and took part in university hackathons and coding contests.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-block contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <h2 id="contact-heading" class="section-heading">Let us talk about your next backend.</h2>
+        <p class="contact-intro">I am open to internships and junior backend or full-stack roles. Email is the fastest way to reach me.</p>
+
+        <div class="contact-grid row g-4 g-lg-5 align-items-start">
+          <div class="col-12 col-lg-7">
+            <a class="contact-email" id="contact-email" href="mailto:pandeysanjeev776@gmail.com">pandeysanjeev776@gmail.com</a>
+
+            <div class="contact-actions">
+              <button type="button" class="btn-outline" id="copy-email-btn">Copy email</button>
+              <a class="btn-solid" href="assets/resume.pdf" download>Download resume</a>
+              <span class="sr-only" id="copy-email-status" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-5">
+            <dl class="contact-list">
+              <div class="contact-row">
+                <dt class="contact-label">Phone</dt>
+                <dd class="contact-value">
+                  <a class="contact-value-link" href="tel:+919473966106">+91 9473966106</a>
+                </dd>
+              </div>
+              <div class="contact-row">
+                <dt class="contact-label">GitHub</dt>
+                <dd class="contact-value">
+                  <a class="contact-value-link" href="https://github.com/SANJEEVHEMISPHERE" target="_blank" rel="noopener noreferrer">github.com/SANJEEVHEMISPHERE</a>
+                </dd>
+              </div>
+              <div class="contact-row">
+                <dt class="contact-label">LinkedIn</dt>
+                <dd class="contact-value">
+                  <a class="contact-value-link" href="LINKEDIN_URL_HERE" target="_blank" rel="noopener noreferrer">LINKEDIN_URL_HERE</a><!-- TODO: replace with my real LinkedIn URL and show "linkedin.com/in/..." text -->
+                </dd>
+              </div>
+              <div class="contact-row">
+                <dt class="contact-label">Location</dt>
+                <dd class="contact-value">Roorkee, Uttarakhand, India</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <div class="footer-brand">
+          <p class="footer-name">Sanjeev Pandey</p>
+          <p class="footer-role">Backend and Full Stack Developer</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <ul class="footer-links">
+            <li><a class="footer-link" href="#about">About</a></li>
+            <li><a class="footer-link" href="#skills">Skills</a></li>
+            <li><a class="footer-link" href="#experience">Experience</a></li>
+            <li><a class="footer-link" href="#projects">Projects</a></li>
+            <li><a class="footer-link" href="#education">Education</a></li>
+            <li><a class="footer-link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-meta">
+          <a class="hero-text-link" href="#home">Back to top</a>
+          <p class="footer-copyright">Copyright 2026 Sanjeev Pandey</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="cert-viewer" class="cert-viewer" aria-labelledby="cert-viewer-caption">
+    <div class="cert-viewer-inner">
+      <div class="cert-viewer-header">
+        <p class="cert-viewer-caption" id="cert-viewer-caption"></p>
+        <button type="button" class="cert-viewer-close" id="cert-viewer-close" aria-label="Close certificate">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="cert-viewer-body">
+        <div class="cert-viewer-stage">
+          <img class="cert-viewer-img" id="cert-viewer-img" width="1200" height="900" loading="lazy" decoding="async" alt="">
+          <p class="cert-viewer-error" id="cert-viewer-error" hidden>Certificate image could not be loaded.</p>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
