@@ -26,7 +26,7 @@ PORTFOLIO/
 │   │   ├── sms-student.jpg
 │   │   └── sms-teacher.jpg
 │   ├── resume.pdf
-│   └── sanjeev.webp
+│   └── sanjeev.jpg
 ├── css/
 │   └── style.css
 ├── js/
@@ -47,7 +47,7 @@ PORTFOLIO/
 
 ## 4. How to change things
 
-- **Profile photo:** Save your portrait photo at `assets/sanjeev.webp` (`1024 x 1024` pixels works best).
+- **Profile photo:** Save your portrait photo at `assets/sanjeev.jpg` (`1024 x 1024` pixels works best).
 - **Resume PDF:** Save your resume file at `assets/resume.pdf`.
 - **Certificate images:** Save your internship certificates with these exact filenames:
   - `assets/certs/digital-in-app.jpg`
@@ -82,12 +82,12 @@ PORTFOLIO/
 
 1. In your Vercel project, go to **Settings -> Domains** and add your domain (or use the `.vercel.app` URL Vercel gives you).
 2. Once you have your final live `https://...` address:
-   - In `index.html` `<head>`, add `<link rel="canonical" href="https://your-site-url/">` and `<meta property="og:url" content="https://your-site-url/">`, and update `og:image` to `https://your-site-url/assets/sanjeev.webp` (removing the TODO comment).
+   - In `index.html` `<head>`, add `<link rel="canonical" href="https://your-site-url/">` and `<meta property="og:url" content="https://your-site-url/">`, and update `og:image` to `https://your-site-url/assets/sanjeev.jpg` (removing the TODO comment).
    - Create `sitemap.xml` in the root folder pointing to `https://your-site-url/`.
 
 ## 6. Final checklist before sharing the link
 
-- [ ] All images exist in `assets/` (`sanjeev.webp`, 3 certificate `.jpg` files, 3 project `.png` files) and load without broken icons.
+- [ ] All images exist in `assets/` (`sanjeev.jpg`, certificate/offer-letter `.jpg` files, project screenshots) and load without broken icons.
 - [ ] `assets/resume.pdf` exists and downloads cleanly from both Hero and Contact.
 - [ ] `LINKEDIN_URL_HERE` is replaced with your real LinkedIn URL in Hero, Contact, and JSON-LD.
 - [ ] The AI-Based Stock Predictor GitHub link (`gemini-portfolio-advisor`) is confirmed or updated.
