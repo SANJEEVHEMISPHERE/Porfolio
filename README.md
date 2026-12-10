@@ -37,6 +37,7 @@ PORTFOLIO/
 ├── PROJECT_RULES.md
 ├── README.md
 ├── robots.txt
+├── sitemap.xml
 └── vercel.json
 ```
 
